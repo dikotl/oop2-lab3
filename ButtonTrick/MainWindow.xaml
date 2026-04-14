@@ -1,0 +1,41 @@
+<Window
+    x:Class="ButtonTrick.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="Unclickable Button App"
+    Height="400"
+    Width="600"
+    Loaded="Window_Loaded"
+    SizeChanged="Window_SizeChanged"
+    WindowStartupLocation="CenterScreen">
+
+    <Canvas
+        x:Name="MainCanvas"
+        Background="Transparent"
+        MouseMove="MainCanvas_MouseMove">
+
+        <TextBlock
+            x:Name="HeaderTextBlock"
+            Text="Do you agree to the terms and conditions?"
+            FontSize="20"
+            FontWeight="Bold"/>
+
+        <Button
+            x:Name="YesButton"
+            Content="Yes"
+            Width="100"
+            Height="40"
+            FontSize="16"
+            Click="YesButton_Click"/>
+
+        <Button
+            x:Name="NoButton"
+            Content="No"
+            Width="100"
+            Height="40"
+            FontSize="16"
+            Focusable="False"
+            Click="NoButton_Click"/>
+
+    </Canvas>
+</Window>
