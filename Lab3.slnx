@@ -1,3 +1,4 @@
 <Solution>
-  <Project Path="ButtonTrick/ButtonTrick.csproj" />
+  <Project Path="ButtonTrick/ButtonTrick.csproj"/>
+  <Project Path="ButtonGenerator/ButtonGenerator.csproj"/>
 </Solution>

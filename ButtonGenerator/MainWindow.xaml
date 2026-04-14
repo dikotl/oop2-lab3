@@ -1,0 +1,85 @@
+<Window
+    x:Class="ButtonGenerator.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="Button Generator"
+    Height="450"
+    MinHeight="450"
+    Width="600"
+    MinWidth="600">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0"
+                    Orientation="Horizontal"
+                    Margin="0,0,0,10">
+            <Button
+                Content="Generate"
+                Width="80"
+                Click="Generate_Click"/>
+
+            <Label
+                Content="From:"
+                VerticalAlignment="Center"/>
+            <TextBox
+                x:Name="txtFrom"
+                Width="60"
+                Margin="5,0,15,0"
+                VerticalAlignment="Center"
+                Text="1"/>
+
+            <Label
+                Content="To:"
+                VerticalAlignment="Center"/>
+            <TextBox
+                x:Name="txtTo"
+                Width="60"
+                Margin="5,0,15,0"
+                VerticalAlignment="Center"
+                Text="20"/>
+
+            <Label
+                Content="Step:"
+                VerticalAlignment="Center"/>
+            <TextBox
+                x:Name="txtStep"
+                Width="60"
+                Margin="5,0,15,0"
+                VerticalAlignment="Center"
+                Text="1"/>
+        </StackPanel>
+
+        <StackPanel
+            Grid.Row="1"
+            Orientation="Horizontal"
+            Margin="0,0,0,10">
+            <Button
+                Content="Remove"
+                Width="80"
+                Click="Remove_Click"/>
+
+            <Label
+                Content="Divisible by:"
+                VerticalAlignment="Center"/>
+            <TextBox
+                x:Name="txtDivisible"
+                Width="60"
+                Margin="5,0,15,0"
+                VerticalAlignment="Center"
+                Text="2"/>
+        </StackPanel>
+
+        <ScrollViewer
+            Grid.Row="2"
+            VerticalScrollBarVisibility="Auto">
+            <WrapPanel
+                x:Name="btnContainer"
+                Orientation="Horizontal"/>
+        </ScrollViewer>
+    </Grid>
+</Window>
